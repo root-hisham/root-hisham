@@ -2,13 +2,25 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./dark.svg">
     <source media="(prefers-color-scheme: light)" srcset="./light.svg">
-    <img src="./light.svg" alt="Hisham — BCA student building toward cybersecurity and SOC roles. Focus: security, Linux, networking, Python. Based in Kerala, India." width="100%">
+    <img src="./light.svg" alt="Hisham — Entrepreneur, tech enthusiast and cybersecurity professional. Ethical hacking and networking. Based in Kerala, India." width="100%">
   </picture>
 </p>
 
 ## About Me
 
-I'm Hisham, a BCA student at IGNOU based in Kerala, India. I'm building a foundation in cybersecurity, networking, Linux/system administration and Python, with a career direction toward cybersecurity and SOC-related roles.
+I'm **Hisham**, an entrepreneur, tech enthusiast and cybersecurity professional from Kerala, India. I work where security, networking and building things meet: securing systems, understanding how networks behave, and turning ideas into real products.
+
+I'm also a lifelong student with a Diploma in Networking, always learning by doing.
+
+## What Connects It All
+
+| | |
+| --- | --- |
+| 🚀 **Entrepreneur** | Building [AI Learners](https://ailearners.online), a learning platform |
+| 🛡️ **Cybersecurity** | Security fundamentals, SOC and security monitoring |
+| 🕵️ **Ethical Hacking** | Finding weaknesses legally, so they can be fixed |
+| 🌐 **Networking** | The foundation under every secure system |
+| 🎓 **Student** | Still curious, still levelling up |
 
 ## Cybersecurity Focus
 
@@ -43,15 +55,13 @@ Add real projects here once they exist, for example:
 - [project-name](https://github.com/root-hisham/project-name) — one-line description
 -->
 
-## Current Learning
+## Currently Exploring
 
-- BCA studies (IGNOU)
-- Cybersecurity
-- SOC concepts
-- Linux
+- SOC concepts and security monitoring
+- Ethical hacking
+- Linux and system administration
 - Networking
 - Python
-- System administration
 
 ## GitHub Contributions
 
@@ -66,4 +76,5 @@ Add real projects here once they exist, for example:
 ## Connect With Me
 
 - LinkedIn: [linkedin.com/in/hisham19](https://www.linkedin.com/in/hisham19)
+- Website: [ailearners.online](https://ailearners.online)
 - GitHub: [github.com/root-hisham](https://github.com/root-hisham)
